@@ -2,6 +2,10 @@
 
 **个人测试实践 · 2026 年 12 月**
 
+[实机演示（MP4 · 59 秒）](https://raw.githubusercontent.com/Copycatpz/Nightreign-Xe-Compatibility/main/media/nightreign-xe-demo.mp4)　｜　[下载作品集（ZIP · 12.2 MB）](https://github.com/Copycatpz/Nightreign-Xe-Compatibility/raw/refs/heads/main/media/nightreign-xe-portfolio.zip)
+
+演示为静音剪辑，依次展示核显配置、游戏标题、圆桌厅堂（00:06）、乘鹰出击（00:21）和实战特效（00:44）。片段用于观察画面与操作表现，未收录通关结算。作品集另附测试报告和 6 次运行的脱敏记录。
+
 ## 结论
 
 **第一阶段 · 本体离线游玩。** 在 Intel Iris Xe 笔记本上，Smooth300 通过 VKD3D-Proton 将 DX12 调用转换至 Vulkan，调整描述符资源分配。游戏从启动即闪退改善到能进入训练场、出击并击败夜王，已达到本体离线游玩的目标。
